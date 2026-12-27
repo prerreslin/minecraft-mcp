@@ -6,7 +6,7 @@
 
 ## Установка
 
-1. Собрать: `./gradlew build`, jar лежит в `build/libs/mcpbridge-1.3.1.jar`.
+1. Скачать `mcpbridge-1.3.1.jar` из [релизов](https://github.com/prerreslin/minecraft-mcp/releases/latest) или собрать: `./gradlew build`, jar будет в `build/libs/`.
 2. Кинуть jar в `mods/` (Forge 1.20.1, 47.x).
 3. Зайти в мир. В логе будет `MCP Bridge listening on http://127.0.0.1:25599/mcp`.
 4. Подключить к Claude Code:
